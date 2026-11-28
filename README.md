@@ -1,6 +1,6 @@
-\# GitHub Collaboration Practical
+\## Collaboration Update
 
 
 
-This project demonstrates remote repository management and collaborative development using GitHub.
+This section was added using a separate feature branch.
 
